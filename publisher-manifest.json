@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a7215ef29d3dd99b34faf11f",
+  "owner": "rtedbtqmng",
+  "repo": "page-1b95e1638d433d909365dacd",
+  "title": "极兔云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1b95e1638d433d909365dacd",
+      "a": "极兔云",
+      "b": "机场官网线路发布页",
+      "entity": "极兔云",
+      "brand": "极兔云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ee8d6d5a5921982155b2112b3c4c8e71d7a0b78d55101c9e13e03bc541ddc228",
+      "content": {
+        "primary_entity": "极兔云",
+        "keyword1": "极兔云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，月付年付灵活可选，按设备数量与流量需求选择即可。",
+          "AI_HERO_SUBTITLE": "极兔云线路清晰套餐直观",
+          "AI_HERO_INTRO": "极兔云专注于多设备网络加速服务，提供基础版、旗舰版与团队版三档套餐，覆盖个人到团队使用场景。按流量与设备数选择合适方案，搭配各平台客户端即可开始使用。",
+          "AI_VISUAL_TITLE": "极兔云套餐速览",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人团队",
+          "AI_HIGHLIGHT_2": "年付方案更省日常开销",
+          "AI_HIGHLIGHT_3": "多客户端适配灵活选择",
+          "AI_FEATURES_INTRO": "从流量、设备数到线路类型，三项特点帮你快速定位合适套餐。",
+          "AI_FEATURES_TITLE": "套餐与适配要点",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台，旗舰版 5 台，团队版最多 20 台同时在线。",
+          "AI_FEATURE_TITLE_2": "按流量定档位",
+          "AI_FEATURE_TEXT_2": "每月 100GB 至 1000GB 三档流量，按日常用量选择不浪费。",
+          "AI_FEATURE_TITLE_3": "按线路选体验",
+          "AI_FEATURE_TEXT_3": "普通节点池满足浏览，IPLC 专线与 VIP 节点适合游戏和团队。",
+          "AI_CLIENTS_TITLE": "客户端选择建议",
+          "AI_CLIENTS_INTRO": "不同设备搭配对应客户端使用，请依据客户端文档完成订阅配置。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；年付分别 ¥150、¥350、¥850，按设备与流量需求选择。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "选择服务、确认适配要求、按客户端文档配置订阅，即可完成上手。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量，在基础版、旗舰版或团队版中选定一项。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备与系统版本，选择对应的客户端类型。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所用客户端文档导入订阅信息，完成后即可连接使用。",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "极兔云套餐怎么选比较合适？",
+          "AI_FAQ_ANSWER_1": "单设备日常浏览选基础版 100GB 流量；多设备或需要流媒体、游戏加速选旗舰版 300GB；团队协作或高带宽需求选团队版 1000GB。",
+          "AI_FAQ_QUESTION_2": "同一账号能同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线，超出数量需升级套餐或减少在线设备。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付按月折算更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。适合确定长期使用的用户，月付则更为灵活。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入到客户端？",
+          "AI_FAQ_ANSWER_4": "在所选客户端中按文档说明添加订阅链接或导入配置，保存后更新节点列表即可使用，具体步骤以对应客户端文档为准。",
+          "AI_FAQ_QUESTION_5": "旗舰版的 IPLC 专线适合哪些场景？",
+          "AI_FAQ_ANSWER_5": "IPLC 专线针对游戏加速和低延迟场景优化，适合对连接稳定性要求较高的用户，也支持全节点原生流媒体解锁。",
+          "AI_CLOSING_TITLE": "选好套餐即刻开始",
+          "AI_CLOSING_TEXT": "结合设备数与流量需求选定套餐，按客户端文档完成配置即可使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "vyxz0i.cn",
+    "host": "vyxz0i.cn"
+  },
+  "file_hashes": {
+    "index.html": "e9cbf486e191d50f143db711ccddca536fa75a77ed2e2c9989275a4d06c76c4d",
+    "sitemap.xml": "54894fb14e78c006fd49d2be18c0d7964160f817f25f6c585c89665cb1bd7f3d",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "300ef397db26ff0994446b9aa10998ef57e46720017e41501b21925449d0a741",
+    "robots.txt": "10a81211a75ab6684e0b968b9b1528ebda251fc4759a93da14ea8820f4d190d8",
+    "12eb4c63ec2417262a1abdafea3f86eb.txt": "433fa92198bbbff9caf8f8b546ae4466dbaf10e8e68c9adb003915d7377d1118"
+  },
+  "revision": "cf0b703db7e5a6efbcb7940fb103f8c94e4d7d12e2fc406ecdb61892f5a45006"
+}
